@@ -1,0 +1,87 @@
+body {
+  font-family: Arial, sans-serif;
+  font-size: 100%;
+  background-color: #140CF0;
+  color: #fff;
+  margin: 0;
+}
+
+ul { margin: 0; padding: 0; } 
+ul li { list-style-type: none; } 
+a { text-decoration: none; } 
+
+header { padding: 50px 0; background-color: #272FD6; }
+h1, h2 { color: #ffffff; text-align: center; }
+
+nav { background-color: #1F26A6; border-color: #FFFFFF; min-height: 64px; }
+nav li { float: left; width: 100px; }
+nav a { display: block; color: #000000; line-height: 4em; font-weight: bold; text-align: center; }
+nav li a:hover { color: #FFFFFF; background-color: #000FFF; }
+
+.square {
+  width: 90px;
+  height: 90px;
+  margin: 30px auto;
+  background-color: #123456;
+  animation-name: spin;
+  animation-duration: 4s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  25% {
+    background-color: yellow;
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+p { font-size: 16px; line-height: 1.3em; margin-top: 0.1em; margin-bottom: 0; color: #black; }
+
+.img-left { width: 200px; float: left; margin-right: 15px; }
+
+.inline-img img {
+ transform: scale(0.95); 
+transition: .3c; 
+    max-width: 35%; 
+  width: 250px;
+  height: auto;         
+  display: inline-block;
+  border-radius: 15px;
+  box-shadow: 2px 3px 5px rgba(0,0,0,0.5);
+  margin: 10px;
+}
+.inline-img img:hover{ 
+
+transform: scale(1); 
+
+} 
+.multimedia { 
+
+    overflow: auto; 
+} 
+
+.multimedia-video {
+  display: inline-block;
+  float: left;
+  padding-left: 5px;
+  padding-right: 5px;
+  width: 33.33%%;
+  box-sizing: border-box;
+}
+form { 
+
+    padding: 15px 0; 
+
+    float: right; 
+
+} 
+footer { background-color: #1F26A6; color: #black; padding: 20px 0; margin-top: 30px; clear: both; }
